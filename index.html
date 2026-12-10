@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتب النائب عماد قاسم عزيز</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#171b45;
+--indigo:#343d83;
+--accent:#6974c8;
+--white:#fff;
+--bg:#f5f5f1;
+--soft:#eceef8;
+--text:#20233d;
+--muted:#777b91;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tajawal,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+.container{width:92%;max-width:1120px;margin:auto}
+header{background:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #eee}
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0;gap:15px}
+.brand{font-size:19px;font-weight:800;color:var(--navy)}
+nav .links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+nav .links a{
+background:var(--navy);
+color:var(--white);
+text-decoration:none;
+padding:8px 15px;
+border-radius:8px;
+font-size:14px;
+font-weight:700;
+transition:all 0.25s ease;
+display:inline-block;
+}
+nav .links a:hover{
+background:var(--indigo);
+transform:translateY(-2px);
+box-shadow:0 4px 10px rgba(23,27,69,0.2);
+}
+.btn{background:var(--navy);color:white;padding:12px 20px;border:0;border-radius:10px;cursor:pointer;font-family:inherit;font-weight:bold}
+.hero{background:linear-gradient(120deg,#171b45,#343d83);color:white;padding:75px 0}
+.hero h1{font-size:45px;line-height:1.4;margin:0}
+.hero p{color:#e0e2f5;font-size:17px;max-width:650px}
+.hero .btn{background:white;color:var(--navy);margin-left:8px}
+section{padding:60px 0}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{color:var(--navy);font-size:30px;margin:5px}
+.heading p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card,.form-card,.track-box{background:white;padding:23px;border-radius:17px;border:1px solid #e5e6ed;box-shadow:0 8px 25px #171b4510}
+.card h3,.form-card h3{color:var(--navy)}
+.card p{color:var(--muted)}
+.about{background:white}
+.about h2{color:var(--navy)}
+.forms{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{margin-bottom:13px}
+label{display:block;font-weight:bold;font-size:14px;margin-bottom:5px}
+input,textarea,select{width:100%;padding:12px;border:1px solid #ddd;border-radius:9px;font-family:inherit;outline:none}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--accent)}
+.form-card .btn{width:100%}
+.track-box{max-width:650px;margin:auto}
+.track-row{display:flex;gap:10px}
+.result{display:none;background:var(--soft);padding:15px;border-radius:10px;margin-top:15px}
+.contact{background:var(--navy);color:white;text-align:center}
+.contact h2{color:white}
+footer{background:#111433;color:white;text-align:center;padding:18px;font-size:13px}
+.admin-button{position:fixed;bottom:15px;left:15px;background:white;color:var(--navy);border:1px solid #ddd;border-radius:30px;padding:12px;cursor:pointer;z-index:15}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:30;align-items:center;justify-content:center;padding:15px}
+.modal.show{display:flex}
+.modal-content{background:white;padding:25px;border-radius:17px;width:100%;max-width:850px;max-height:90vh;overflow:auto}
+.modal-content h2{color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0}
+.stat{background:var(--soft);padding:13px;border-radius:10px}
+.stat b{display:block;font-size:23px;color:var(--navy)}
+table{width:100%;border-collapse:collapse;min-width:650px;font-size:13px}
+td,th{padding:10px;border-bottom:1px solid #eee;text-align:right}
+th{background:var(--soft);color:var(--navy)}
+.table-wrap{overflow:auto}
+@media(max-width:750px){
+nav{flex-wrap:wrap}
+nav .links{width:100%;display:flex;flex-wrap:wrap;gap:6px}
+nav .links a{padding:7px 11px;font-size:13px}
+.cards,.forms{grid-template-columns:1fr}
+.hero h1{font-size:34px}
+.track-row{flex-direction:column}
+.stats{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="brand">مكتب النائب عماد قاسم عزيز</div>
+<div class="links">
+<a href="#home">الرئيسية</a>
+<a href="#about">عن المكتب</a>
+<a href="#services">الخدمات</a>
+<a href="#forms">الطلبات والشكاوى</a>
+<a href="#track">المتابعة</a>
+<a href="#contact">التواصل</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container">
+<h1>الخدمة الفردية<br>للأشخاص</h1>
+<p>منصة إلكترونية لاستقبال طلبات وشكاوى ومقترحات المواطنين في محافظة ذي قار والتواصل مع مكتب النائب.</p>
+<a class="btn" href="#forms">تقديم طلب أو شكوى</a>
+<a class="btn" href="#track">متابعة طلب</a>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<div class="heading">
+<h2>خدمات المنصة</h2>
+<p>قنوات التواصل مع مكتب النائب.</p>
+</div>
+<div class="cards">
+<div class="card"><h3>📄 تقديم طلب</h3><p>إرسال طلب إلى مكتب النائب مع تفاصيله وبيانات التواصل.</p></div>
+<div class="card"><h3>📝 تقديم شكوى</h3><p>استقبال الشكاوى والملاحظات ومتابعتها.</p></div>
+<div class="card"><h3>🔎 متابعة الطلبات</h3><p>معرفة حالة الطلب باستخدام الرقم المرجعي.</p></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container">
+<div class="heading">
+<h2>عن المكتب</h2>
+<p>مكتب النائب عماد قاسم عزيز – محافظة ذي قار.</p>
+</div>
+<p>منصة تهدف إلى تسهيل التواصل الإلكتروني مع المواطنين وتنظيم استقبال الطلبات والشكاوى والمقترحات.</p>
+</div>
+</section>
+
+<section id="forms">
+<div class="container">
+<div class="heading">
+<h2>الطلبات والشكاوى</h2>
+<p>لا يحتاج المواطن إلى تسجيل حساب أو تسجيل دخول.</p>
+</div>
+<div class="forms">
+
+<form class="form-card" id="requestForm">
+<h3>📄 تقديم طلب</h3>
+<div class="field"><label>الاسم الكامل</label><input name="name" required></div>
+<div class="field"><label>رقم الهاتف</label><input name="phone" required></div>
+<div class="field"><label>القضاء / الناحية</label><input name="area"></div>
+<div class="field"><label>عنوان الطلب</label><input name="subject" required></div>
+<div class="field"><label>تفاصيل الطلب</label><textarea name="details" required></textarea></div>
+<button class="btn">إرسال الطلب</button>
+</form>
+
+<form class="form-card" id="complaintForm">
+<h3>📝 تقديم شكوى</h3>
+<div class="field"><label>الاسم الكامل</label><input name="name" required></div>
+<div class="field"><label>رقم الهاتف</label><input name="phone" required></div>
+<div class="field"><label>القضاء / الناحية</label><input name="area"></div>
+<div class="field"><label>عنوان الشكوى</label><input name="subject" required></div>
+<div class="field"><label>تفاصيل الشكوى</label><textarea name="details" required></textarea></div>
+<button class="btn">إرسال الشكوى</button>
+</form>
+
+</div>
+</div>
+</section>
+
+<section id="track">
+<div class="container">
+<div class="heading"><h2>متابعة الطلب</h2><p>أدخل الرقم المرجعي الخاص بك.</p></div>
+<div class="track-box">
+<div class="track-row">
+<input id="trackInput" placeholder="رقم المتابعة">
+<button class="btn" type="button" onclick="trackItem()">بحث</button>
+</div>
+<div class="result" id="result"></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+<h2>التواصل مع المكتب</h2>
+<p>محافظة ذي قار – العراق</p>
+<p>رقم الهاتف وواتساب المكتب سيضافان لاحقاً.</p>
+</div>
+</section>
+</main>
+
+<footer>جميع الحقوق محفوظة © 2026 مكتب النائب عماد قاسم عزيز</footer>
+
+<button class="admin-button" onclick="openAdmin()">⚙ لوحة تحكم المدير</button>
+
+<div class="modal" id="adminModal">
+<div class="modal-content">
+<h2>لوحة تحكم المدير</h2>
+<div id="login">
+<div class="field"><label>اسم المستخدم</label><input id="user" value="admin"></div>
+<div class="field"><label>كلمة المرور</label><input id="pass" type="password"></div>
+<button class="btn" onclick="login()">دخول</button>
+<p>دخول تجريبي: admin / 123456</p>
+</div>
+<div id="dashboard" style="display:none">
+<div class="stats">
+<div class="stat">كل الرسائل<b id="total">0</b></div>
+<div class="stat">الطلبات<b id="requests">0</b></div>
+<div class="stat">الشكاوى<b id="complaints">0</b></div>
+</div>
+<div class="table-wrap" id="table"></div>
+<button class="btn" onclick="logout()">خروج</button>
+<button class="btn" onclick="exportCSV()">تنزيل البيانات</button>
+</div>
+<button class="btn" style="margin-top:15px" onclick="closeAdmin()">إغلاق</button>
+</div>
+</div>
+
+<script>
+const WHATSAPP_NUMBER = "";
+const ADMIN_USER = "admin";
+const ADMIN_PASS = "123456";
+const KEY = "office_messages";
+const STATUSES = ["تم الاستلام","قيد المراجعة","قيد المتابعة","تمت الإجابة","مكتمل"];
+
+function getData(){return JSON.parse(localStorage.getItem(KEY)||"[]")}
+function saveData(data){localStorage.setItem(KEY,JSON.stringify(data))}
+function refNumber(){return "IQ-2026-"+Date.now().toString().slice(-7)}
+
+function escapeHTML(s){
+return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))
+}
+
+function setupForm(id,type){
+document.getElementById(id).addEventListener("submit",function(e){
+e.preventDefault();
+const data=Object.fromEntries(new FormData(this).entries());
+const item={
+...data,type,
+ref:refNumber(),
+status:"تم الاستلام",
+date:new Date().toLocaleString("ar-IQ"),
+reply:""
+};
+const all=getData();
+all.unshift(item);
+saveData(all);
+this.reset();
+alert("تم تسجيل "+type+"\nرقم المتابعة: "+item.ref);
+document.getElementById("trackInput").value=item.ref;
+trackItem();
+
+if(WHATSAPP_NUMBER){
+const msg=`${type}%0Aالاسم: ${encodeURIComponent(item.name)}%0Aالهاتف: ${encodeURIComponent(item.phone)}%0Aالتفاصيل: ${encodeURIComponent(item.details)}%0Aالرقم: ${item.ref}`;
+window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,"_blank");
+}
+});
+}
+
+setupForm("requestForm","طلب");
+setupForm("complaintForm","شكوى");
+
+function trackItem(){
+const ref=document.getElementById("trackInput").value.trim();
+const item=getData().find(x=>x.ref===ref);
+const result=document.getElementById("result");
+result.style.display="block";
+if(!item){
+result.innerHTML="<b>لم يتم العثور على الطلب.</b>";
+return;
+}
+result.innerHTML=`<b>${escapeHTML(item.type)}: ${escapeHTML(item.subject)}</b><p>الرقم: ${item.ref}</p><p>الحالة: <b>${escapeHTML(item.status)}</b></p><p>التاريخ: ${escapeHTML(item.date)}</p>${item.reply?`<p>رد المكتب: ${escapeHTML(item.reply)}</p>`:""}`;
+}
+
+function openAdmin(){document.getElementById("adminModal").classList.add("show")}
+function closeAdmin(){document.getElementById("adminModal").classList.remove("show")}
+
+function login(){
+if(document.getElementById("user").value===ADMIN_USER &&
+document.getElementById("pass").value===ADMIN_PASS){
+document.getElementById("login").style.display="none";
+document.getElementById("dashboard").style.display="block";
+render();
+}else alert("بيانات الدخول غير صحيحة");
+}
+
+function logout(){
+document.getElementById("dashboard").style.display="none";
+document.getElementById("login").style.display="block";
+document.getElementById("pass").value="";
+}
+
+function render(){
+const data=getData();
+document.getElementById("total").textContent=data.length;
+document.getElementById("requests").textContent=data.filter(x=>x.type==="طلب").length;
+document.getElementById("complaints").textContent=data.filter(x=>x.type==="شكوى").length;
+if(!data.length){
+document.getElementById("table").innerHTML="<p>لا توجد طلبات حالياً.</p>";
+return;
+}
+document.getElementById("table").innerHTML=`
+<table>
+<tr><th>الرقم والنوع</th><th>المواطن</th><th>التفاصيل</th><th>الحالة</th><th>الرد</th></tr>
+${data.map(x=>`
+<tr>
+<td>${escapeHTML(x.type)}<br>${x.ref}</td>
+<td>${escapeHTML(x.name)}<br>${escapeHTML(x.phone)}</td>
+<td>${escapeHTML(x.subject)}<br>${escapeHTML(x.details)}</td>
+<td><select onchange="updateStatus('${x.ref}',this.value)">
+${STATUSES.map(s=>`<option ${x.status===s?"selected":""}>${s}</option>`).join("")}
+</select></td>
+<td><textarea id="reply-${x.ref}" rows="2">${escapeHTML(x.reply)}</textarea>
+<button class="btn" onclick="saveReply('${x.ref}')">حفظ</button></td>
+</tr>`).join("")}
+</table>`;
+}
+
+function updateStatus(ref,status){
+const data=getData();
+const item=data.find(x=>x.ref===ref);
+if(item){item.status=status;saveData(data);render()}
+}
+
+function saveReply(ref){
+const data=getData();
+const item=data.find(x=>x.ref===ref);
+if(item){
+item.reply=document.getElementById("reply-"+ref).value;
+saveData(data);
+alert("تم حفظ الرد");
+}
+}
+
+function exportCSV(){
+const data=getData();
+if(!data.length){alert("لا توجد بيانات");return}
+const headers=["النوع","الرقم","الاسم","الهاتف","الموضوع","التفاصيل","الحالة"];
+const rows=data.map(x=>[x.type,x.ref,x.name,x.phone,x.subject,x.details,x.status]);
+const csv="\uFEFF"+[headers,...rows].map(r=>r.map(v=>'"'+String(v||"").replace(/"/g,'""')+'"').join(",")).join("\n");
+const a=document.createElement("a");
+a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
+a.download="requests.csv";
+a.click();
+}
+</script>
+</body>
+</html>
