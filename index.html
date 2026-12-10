@@ -39,11 +39,15 @@ background:var(--indigo);
 transform:translateY(-2px);
 box-shadow:0 4px 10px rgba(23,27,69,0.2);
 }
-.btn{background:var(--navy);color:white;padding:12px 20px;border:0;border-radius:10px;cursor:pointer;font-family:inherit;font-weight:bold}
-.hero{background:linear-gradient(120deg,#171b45,#343d83);color:white;padding:75px 0}
-.hero h1{font-size:45px;line-height:1.4;margin:0}
+.btn{background:var(--navy);color:white;padding:12px 20px;border:0;border-radius:10px;cursor:pointer;font-family:inherit;font-weight:bold;text-decoration:none;display:inline-block}
+.hero{background:linear-gradient(120deg,#171b45,#343d83);color:white;padding:65px 0}
+.hero-wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:30px}
+.hero-text{flex:1;min-width:280px}
+.hero h1{font-size:42px;line-height:1.4;margin:0}
 .hero p{color:#e0e2f5;font-size:17px;max-width:650px}
-.hero .btn{background:white;color:var(--navy);margin-left:8px}
+.hero .btn{background:white;color:var(--navy);margin-left:8px;margin-top:8px}
+.hero-img{flex:1;min-width:250px;text-align:center}
+.hero-img img{width:100%;max-width:310px;border-radius:18px;border:4px solid rgba(255,255,255,0.25);box-shadow:0 10px 25px rgba(0,0,0,0.3)}
 section{padding:60px 0}
 .heading{text-align:center;margin-bottom:30px}
 .heading h2{color:var(--navy);font-size:30px;margin:5px}
@@ -84,7 +88,7 @@ nav{flex-wrap:wrap}
 nav .links{width:100%;display:flex;flex-wrap:wrap;gap:6px}
 nav .links a{padding:7px 11px;font-size:13px}
 .cards,.forms{grid-template-columns:1fr}
-.hero h1{font-size:34px}
+.hero h1{font-size:32px}
 .track-row{flex-direction:column}
 .stats{grid-template-columns:1fr 1fr}
 }
@@ -110,11 +114,16 @@ nav .links a{padding:7px 11px;font-size:13px}
 
 <main>
 <section class="hero" id="home">
-<div class="container">
+<div class="container hero-wrap">
+<div class="hero-text">
 <h1>الخدمة الفردية<br>للأشخاص</h1>
 <p>منصة إلكترونية لاستقبال طلبات وشكاوى ومقترحات المواطنين في محافظة ذي قار والتواصل مع مكتب النائب.</p>
 <a class="btn" href="#forms">تقديم طلب أو شكوى</a>
 <a class="btn" href="#track">متابعة طلب</a>
+</div>
+<div class="hero-img">
+<img src="93678b8e-b2f3-4abc-ac9a-58b1ce9f8ce8.JPG" alt="النائب عماد قاسم عزيز">
+</div>
 </div>
 </section>
 
@@ -312,7 +321,7 @@ document.getElementById("table").innerHTML=`
 ${data.map(x=>`
 <tr>
 <td>${escapeHTML(x.type)}<br>${x.ref}</td>
-<td>${escapeHTML(x.name)}<br>${escapeHTML(x.phone)}</td>
+<td>${escapeHTML(x.name)}<br>${x.phone}</td>
 <td>${escapeHTML(x.subject)}<br>${escapeHTML(x.details)}</td>
 <td><select onchange="updateStatus('${x.ref}',this.value)">
 ${STATUSES.map(s=>`<option ${x.status===s?"selected":""}>${s}</option>`).join("")}
