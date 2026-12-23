@@ -63,7 +63,8 @@ color:white;
 position:relative;
 overflow:hidden
 }
-.hero-content{position:relative;z-index:1;max-width:650px;padding:75px 0}
+.hero .container{position:relative}
+.hero-content{position:relative;z-index:1;max-width:650px;padding:55px 0 75px}
 .eyebrow{color:var(--gold);font-size:14px;font-weight:800;display:flex;align-items:center;gap:10px;margin-bottom:20px}
 .eyebrow:before{content:"";width:32px;height:2px;background:var(--gold)}
 .hero h1{font-size:clamp(32px,5vw,55px);line-height:1.35;font-weight:900}
@@ -76,23 +77,56 @@ overflow:hidden
 .btn-outline{border:1px solid #ffffff80;color:white;background:#ffffff12}
 .btn-outline:hover{background:#ffffff25}
 
+/* خيارات صغيرة فوق صورة الواجهة */
+.quick-links{
+display:flex;
+align-items:center;
+gap:10px;
+flex-wrap:wrap;
+padding-top:22px;
+position:relative;
+z-index:5
+}
+.quick-link{
+display:flex;
+align-items:center;
+gap:8px;
+padding:9px 15px;
+border:1px solid #ffffff55;
+border-radius:30px;
+background:#111b3b99;
+color:#fff;
+font-size:13px;
+font-weight:800;
+transition:.25s;
+backdrop-filter:blur(8px)
+}
+.quick-link:hover{
+background:var(--gold);
+border-color:var(--gold);
+color:var(--navy);
+transform:translateY(-3px)
+}
+.quick-icon{
+width:25px;
+height:25px;
+display:grid;
+place-items:center;
+border-radius:50%;
+background:#ffffff18;
+color:var(--gold);
+font-size:14px
+}
+.quick-link:hover .quick-icon{
+background:#111b3b18;
+color:var(--navy)
+}
+
 section{padding:75px 0}
 .section-head{text-align:center;margin-bottom:35px}
 .section-head small{color:var(--gold);font-weight:900;font-size:13px}
 .section-head h2{font-size:30px;color:var(--navy);margin:10px 0}
 .section-head p{color:var(--muted);font-size:15px}
-
-/* الخدمات بدون أيقونات */
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.service{
-background:white;border:1px solid #e9ebf2;border-radius:18px;
-padding:25px;transition:.25s;cursor:pointer;
-box-shadow:0 8px 25px #17264b08
-}
-.service:hover{transform:translateY(-5px);border-color:var(--gold)}
-.service h3{font-size:19px;color:var(--navy);margin-bottom:9px}
-.service p{font-size:14px;color:var(--muted);line-height:1.9}
-.service .arrow{color:var(--gold);font-size:20px;margin-top:15px}
 
 /* استمارة الطلب */
 .form-section{background:#fff}
@@ -228,7 +262,6 @@ background:var(--navy);padding:12px 4%;
 flex-direction:column;align-items:stretch
 }
 nav.open{display:flex}
-.services{grid-template-columns:repeat(2,1fr)}
 .about-grid{grid-template-columns:1fr}
 .contact-grid{grid-template-columns:1fr}
 .upload-grid{grid-template-columns:1fr 1fr}
@@ -239,15 +272,17 @@ url('93678b8e-b2f3-4abc-ac9a-58b1ce9f8ce8.JPG')
 }
 }
 @media(max-width:520px){
-.services{grid-template-columns:1fr}
 .hero{min-height:410px}
-.hero-content{padding:55px 0}
+.hero-content{padding:40px 0 55px}
 section{padding:55px 0}
 .track-wrap .field{flex-direction:column}
 .admin-stats{grid-template-columns:1fr}
 .upload-grid{grid-template-columns:1fr}
 .upload-card{padding:18px}
 .admin-images{grid-template-columns:1fr 1fr}
+.quick-links{gap:7px;padding-top:16px}
+.quick-link{font-size:12px;padding:8px 11px;gap:6px}
+.quick-icon{width:22px;height:22px;font-size:12px}
 }
 </style>
 </head>
@@ -266,7 +301,6 @@ section{padding:55px 0}
 <button class="menu-btn" onclick="toggleMenu()">☰</button>
 <nav id="navigation">
 <a href="#home" onclick="closeMenu()">الرئيسية</a>
-<a href="#services" onclick="closeMenu()">الخدمات</a>
 <a href="#requests" onclick="closeMenu()">تقديم طلب</a>
 <a href="#tracking" onclick="closeMenu()">متابعة</a>
 <a href="#about" onclick="closeMenu()">عن المكتب</a>
@@ -279,6 +313,30 @@ section{padding:55px 0}
 
 <section class="hero" id="home">
 <div class="container">
+
+<!-- الخيارات الصغيرة أعلى صورة الواجهة -->
+<div class="quick-links">
+<a class="quick-link" href="#requests">
+<span class="quick-icon">＋</span>
+<span>تقديم طلب</span>
+</a>
+
+<a class="quick-link" href="#tracking">
+<span class="quick-icon">⌕</span>
+<span>متابعة معاملة</span>
+</a>
+
+<a class="quick-link" href="#about">
+<span class="quick-icon">ⓘ</span>
+<span>عن المكتب</span>
+</a>
+
+<a class="quick-link" href="#contact">
+<span class="quick-icon">✉</span>
+<span>التواصل</span>
+</a>
+</div>
+
 <div class="hero-content">
 <div class="eyebrow">الموقع الرسمي للمكتب النيابي</div>
 <h1>الخدمة الفردية<br><span>للأشخاص</span></h1>
@@ -288,44 +346,11 @@ section{padding:55px 0}
 <a class="btn btn-outline" href="#tracking">تابع معاملتك</a>
 </div>
 </div>
+
 </div>
 </section>
 
-<section id="services">
-<div class="container">
-<div class="section-head">
-<small>خدمات المكتب</small>
-<h2>كيف نستطيع مساعدتك؟</h2>
-<p>خدمات إلكترونية لتسهيل التواصل مع المكتب.</p>
-</div>
-
-<div class="services">
-<a class="service" href="#requests">
-<h3>تقديم طلب</h3>
-<p>إرسال طلبك إلى المكتب لمراجعته ومتابعته.</p>
-<div class="arrow">←</div>
-</a>
-
-<a class="service" href="#tracking">
-<h3>متابعة معاملة</h3>
-<p>معرفة آخر حالة لطلبك باستخدام الرقم المرجعي.</p>
-<div class="arrow">←</div>
-</a>
-
-<a class="service" href="#about">
-<h3>عن المكتب</h3>
-<p>تعرف على المكتب وأهداف المنصة.</p>
-<div class="arrow">←</div>
-</a>
-
-<a class="service" href="#contact">
-<h3>التواصل</h3>
-<p>قنوات التواصل والاستفسار مع المكتب.</p>
-<div class="arrow">←</div>
-</a>
-</div>
-</div>
-</section>
+<!-- تم نقل خيارات الخدمات إلى أعلى الواجهة، مع الإبقاء على أقسامها ووظائفها -->
 
 <section class="form-section" id="requests">
 <div class="container">
