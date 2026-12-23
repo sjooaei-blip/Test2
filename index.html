@@ -5,294 +5,228 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>مكتب النائب عماد قاسم عزيز</title>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
---navy:#171b45;
---indigo:#343d83;
---accent:#6974c8;
---white:#fff;
---bg:#f5f5f9;
---soft:#eceef8;
---text:#20233d;
---muted:#777b91;
+  --navy:#111b3b;
+  --blue:#263d78;
+  --gold:#c5a45c;
+  --light:#f5f6fa;
+  --white:#fff;
+  --text:#202943;
+  --muted:#7b8498;
 }
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-margin:0;
-font-family:Tajawal,sans-serif;
-background:var(--bg);
-color:var(--text);
-line-height:1.8;
+  font-family:'Tajawal',sans-serif;
+  background:var(--light);
+  color:var(--text);
 }
-.container{width:92%;max-width:1120px;margin:auto}
+button,input,textarea,select{font-family:inherit}
+a{text-decoration:none;color:inherit}
+.container{width:min(1150px,92%);margin:auto}
 
+/* Header */
 header{
-background:white;
-position:sticky;
-top:0;
-z-index:10;
-border-bottom:1px solid #eee;
+  background:var(--navy);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 5px 25px #101a3a22;
 }
-nav{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:13px 0;
-gap:15px;
-flex-wrap:wrap;
+.nav{
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
 }
-.brand{
-font-size:19px;
-font-weight:800;
-color:var(--navy);
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{
+  width:44px;height:44px;border:1px solid var(--gold);
+  border-radius:13px;display:grid;place-items:center;
+  color:var(--gold);font-size:22px
 }
-.links{
-display:flex;
-flex-wrap:wrap;
-gap:8px;
+.brand h2{font-size:17px;font-weight:900}
+.brand small{display:block;color:#c5cde0;font-size:11px;margin-top:3px}
+nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+nav a{
+  padding:11px 13px;border-radius:10px;
+  color:#e1e6f2;font-size:14px;transition:.2s
 }
-.links a{
-background:var(--navy);
-color:white;
-text-decoration:none;
-padding:8px 14px;
-border-radius:9px;
-font-size:14px;
-font-weight:700;
-transition:.25s;
-}
-.links a:hover{
-background:var(--accent);
-transform:translateY(-2px);
-}
+nav a:hover{background:#ffffff17;color:var(--gold)}
+.menu-btn{display:none;background:none;border:0;color:white;font-size:25px}
 
-.btn{
-background:var(--navy);
-color:white;
-padding:11px 20px;
-border:0;
-border-radius:10px;
-cursor:pointer;
-font-family:inherit;
-font-weight:bold;
-text-decoration:none;
-display:inline-block;
-transition:.2s;
-}
-.btn:hover{background:var(--accent)}
-
+/* Hero */
 .hero{
-background:linear-gradient(120deg,#171b45,#343d83);
-color:white;
-padding:25px 0 45px;
+  background:linear-gradient(110deg,#101a38eF,#182b57cc),
+  url('93678b8e-b2f3-4abc-ac9a-58b1ce9f8ce8.JPG') center 30%/cover;
+  min-height:430px;
+  display:flex;align-items:center;
+  color:white;position:relative;overflow:hidden;
 }
-.banner{
-width:100%;
-height:330px;
-overflow:hidden;
-border-radius:20px;
-border:3px solid #ffffff30;
-box-shadow:0 10px 30px #0003;
-margin-bottom:25px;
+.hero:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,#101a3844);
+  pointer-events:none
 }
-.banner img{
-width:100%;
-height:100%;
-object-fit:cover;
-object-position:center 30%;
+.hero-content{position:relative;z-index:1;max-width:650px;padding:75px 0}
+.eyebrow{
+  color:var(--gold);font-size:14px;font-weight:800;
+  display:flex;align-items:center;gap:10px;margin-bottom:20px
 }
-.hero-text{text-align:center}
-.hero h1{
-font-size:38px;
-line-height:1.4;
-margin:0;
+.eyebrow:before{content:"";width:32px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(32px,5vw,55px);line-height:1.35;font-weight:900}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:17px;line-height:2;color:#e1e6f2;margin:18px 0 27px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  border:0;border-radius:12px;padding:14px 23px;
+  font-size:15px;font-weight:800;cursor:pointer;transition:.2s
 }
-.hero p{
-color:#e0e2f5;
-font-size:17px;
+.btn-gold{background:var(--gold);color:#17213d}
+.btn-gold:hover{background:#dfc27f;transform:translateY(-2px)}
+.btn-outline{border:1px solid #ffffff80;color:white;background:#ffffff12}
+.btn-outline:hover{background:#ffffff25}
+
+/* General */
+section{padding:75px 0}
+.section-head{text-align:center;margin-bottom:35px}
+.section-head small{color:var(--gold);font-weight:900;font-size:13px}
+.section-head h2{font-size:30px;color:var(--navy);margin:10px 0}
+.section-head p{color:var(--muted);font-size:15px}
+.services{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px
 }
-.hero .btn{
-background:white;
-color:var(--navy);
-margin:5px;
+.service{
+  background:white;border:1px solid #e9ebf2;
+  border-radius:18px;padding:25px;transition:.25s;
+  cursor:pointer;box-shadow:0 8px 25px #17264b08
+}
+.service:hover{transform:translateY(-5px);border-color:#c5a45c}
+.service-icon{
+  width:53px;height:53px;border-radius:15px;
+  background:#eef0f8;color:var(--blue);
+  display:grid;place-items:center;font-size:23px;margin-bottom:18px
+}
+.service h3{font-size:19px;color:var(--navy);margin-bottom:9px}
+.service p{font-size:14px;color:var(--muted);line-height:1.9}
+.service .arrow{color:var(--gold);font-size:20px;margin-top:15px}
+
+/* Forms */
+.form-section{background:#fff}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{
+  background:#fafbfe;border:1px solid #e8eaf1;
+  border-radius:18px;padding:25px
+}
+.panel h3{color:var(--navy);font-size:21px;margin-bottom:8px}
+.panel>p{color:var(--muted);font-size:14px;margin-bottom:22px}
+.field{margin-bottom:15px}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid #dfe3ec;border-radius:10px;
+  padding:13px;background:white;outline:none;font-size:14px
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  border-color:var(--blue);box-shadow:0 0 0 3px #263d7810
+}
+.field textarea{min-height:110px;resize:vertical}
+.submit{width:100%;background:var(--navy);color:white}
+.submit:hover{background:var(--blue)}
+.notice{font-size:12px;color:var(--muted);line-height:1.8;margin-top:12px}
+
+/* Tracking */
+.track-wrap{
+  max-width:650px;margin:auto;background:white;
+  padding:28px;border-radius:18px;border:1px solid #e8eaf1
+}
+.track-wrap .field{display:flex;gap:10px}
+.track-wrap input{flex:1;min-width:0}
+.track-result{
+  margin-top:18px;padding:16px;border-radius:12px;
+  background:#f0f2f8;display:none;line-height:2
 }
 
-section{padding:55px 0}
-.heading{text-align:center;margin-bottom:30px}
-.heading h2{
-color:var(--navy);
-font-size:29px;
-margin:5px;
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-art{
+  min-height:290px;border-radius:20px;
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  display:grid;place-items:center;color:var(--gold);font-size:85px;
+  border:5px solid white;box-shadow:0 15px 35px #18264a20
 }
-.heading p{color:var(--muted)}
+.about-text h2{font-size:29px;color:var(--navy);margin-bottom:15px}
+.about-text p{color:var(--muted);line-height:2.2;font-size:16px}
 
-.cards{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px;
+/* Contact */
+.contact{background:var(--navy);color:white}
+.contact .section-head h2{color:white}
+.contact .section-head p{color:#c5cde0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.contact-item{
+  background:#ffffff0c;border:1px solid #ffffff20;
+  padding:23px;border-radius:15px;text-align:center
 }
-.card{
-background:white;
-padding:23px;
-border-radius:16px;
-border:1px solid #e5e6ed;
-box-shadow:0 8px 25px #171b4510;
-}
-.card h3{color:var(--navy)}
-.card p{color:var(--muted)}
-.service-card{
-cursor:pointer;
-transition:.25s;
-border:2px solid transparent;
-}
-.service-card:hover{
-transform:translateY(-5px);
-border-color:var(--accent);
-}
-.service-card .btn{margin-top:10px}
+.contact-item strong{display:block;color:var(--gold);margin-bottom:9px}
+.contact-item span{font-size:14px;color:#e2e6f0}
 
-.about{background:white}
-.about h2{color:var(--navy)}
-
-.forms{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:20px;
+/* Admin */
+.admin-entry{
+  position:fixed;bottom:18px;left:18px;z-index:90;
+  background:var(--navy);color:white;border:1px solid #ffffff30;
+  width:48px;height:48px;border-radius:50%;font-size:18px;cursor:pointer
 }
-.form-card,.track-box{
-background:white;
-padding:23px;
-border-radius:17px;
-border:1px solid #e5e6ed;
-box-shadow:0 8px 25px #171b4510;
-}
-.form-card h3{color:var(--navy)}
-.field{margin-bottom:13px}
-label{
-display:block;
-font-weight:bold;
-font-size:14px;
-margin-bottom:5px;
-}
-input,textarea,select{
-width:100%;
-padding:12px;
-border:1px solid #ddd;
-border-radius:9px;
-font-family:inherit;
-outline:none;
-}
-textarea{min-height:110px;resize:vertical}
-input:focus,textarea:focus,select:focus{
-border-color:var(--accent);
-}
-.form-card .btn{width:100%}
-
-.track-box{max-width:650px;margin:auto}
-.track-row{display:flex;gap:10px}
-.result{
-display:none;
-background:var(--soft);
-padding:15px;
-border-radius:10px;
-margin-top:15px;
-}
-
-.contact{
-background:var(--navy);
-color:white;
-text-align:center;
-}
-.contact h2{color:white}
-
-footer{
-background:#111433;
-color:white;
-text-align:center;
-padding:18px;
-font-size:13px;
-}
-
-.admin-button{
-position:fixed;
-bottom:15px;
-left:15px;
-background:white;
-color:var(--navy);
-border:1px solid #ddd;
-border-radius:30px;
-padding:12px 18px;
-cursor:pointer;
-z-index:15;
-font-family:inherit;
-font-weight:bold;
-}
-
 .modal{
-display:none;
-position:fixed;
-inset:0;
-background:#0009;
-z-index:30;
-align-items:center;
-justify-content:center;
-padding:15px;
+  display:none;position:fixed;inset:0;background:#080e20c9;
+  z-index:200;align-items:center;justify-content:center;padding:15px
 }
 .modal.show{display:flex}
-.modal-content{
-background:white;
-padding:25px;
-border-radius:17px;
-width:100%;
-max-width:900px;
-max-height:90vh;
-overflow:auto;
+.modal-box{
+  background:white;width:min(900px,100%);max-height:90vh;
+  overflow:auto;border-radius:18px;padding:25px
 }
-.modal-content h2{color:var(--navy)}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.modal-head h2{color:var(--navy)}
+.close{border:0;background:#eef0f5;border-radius:8px;padding:8px 12px;cursor:pointer}
+.login-box{max-width:400px;margin:auto}
+.admin-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.stat{background:#f1f3f9;border-radius:12px;padding:17px;text-align:center}
+.stat strong{display:block;font-size:25px;color:var(--blue)}
+.stat span{font-size:13px;color:var(--muted)}
+.message-card{border:1px solid #e4e7ef;border-radius:12px;padding:16px;margin-bottom:12px}
+.message-card h4{color:var(--navy);margin-bottom:8px}
+.message-card p{font-size:14px;line-height:1.9;color:#596278}
+.message-card select,.message-card textarea{
+  width:100%;padding:10px;border:1px solid #dfe3ec;border-radius:8px;margin-top:9px
+}
+.message-card textarea{min-height:65px}
+.message-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.small-btn{border:0;padding:9px 13px;border-radius:8px;cursor:pointer;font-weight:700}
+.save-btn{background:var(--navy);color:white}
+.delete-btn{background:#fae9e9;color:#a42c2c}
+footer{background:#0b1229;color:#aeb8ce;text-align:center;padding:23px;font-size:13px}
+footer span{color:var(--gold)}
 
-.stats{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:10px;
-margin:15px 0;
+@media(max-width:800px){
+  .menu-btn{display:block}
+  nav{display:none;position:absolute;top:76px;right:0;left:0;background:var(--navy);padding:12px 4%;flex-direction:column;align-items:stretch}
+  nav.open{display:flex}
+  nav a{padding:13px}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
 }
-.stat{
-background:var(--soft);
-padding:13px;
-border-radius:10px;
-}
-.stat b{
-display:block;
-font-size:23px;
-color:var(--navy);
-}
-table{
-width:100%;
-border-collapse:collapse;
-min-width:650px;
-font-size:13px;
-}
-td,th{
-padding:10px;
-border-bottom:1px solid #eee;
-text-align:right;
-}
-th{background:var(--soft);color:var(--navy)}
-.table-wrap{overflow:auto}
-
-@media(max-width:750px){
-nav{justify-content:center}
-.brand{text-align:center;width:100%}
-.links{width:100%;justify-content:center}
-.links a{padding:7px 10px;font-size:12px}
-.cards,.forms{grid-template-columns:1fr}
-.hero h1{font-size:30px}
-.banner{height:230px}
-.track-row{flex-direction:column}
-.stats{grid-template-columns:1fr 1fr}
+@media(max-width:520px){
+  .services{grid-template-columns:1fr}
+  .hero{min-height:410px}
+  .hero-content{padding:55px 0}
+  section{padding:55px 0}
+  .track-wrap .field{flex-direction:column}
+  .admin-stats{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -300,436 +234,392 @@ nav{justify-content:center}
 <body>
 
 <header>
-<div class="container">
-<nav>
-<div class="brand">مكتب النائب عماد قاسم عزيز</div>
-<div class="links">
-<a href="#home">الرئيسية</a>
-<a href="#about">عن المكتب</a>
-<a href="#services">الخدمات</a>
-<a href="#forms">التقديم</a>
-<a href="#complaints">الشكاوى</a>
-<a href="#track">المتابعة</a>
-<a href="#contact">التواصل</a>
-</div>
-</nav>
-</div>
+ <div class="container nav">
+  <div class="brand">
+   <div class="brand-icon">✦</div>
+   <div>
+    <h2>مكتب النائب عماد قاسم عزيز</h2>
+    <small>محافظة ذي قار</small>
+   </div>
+  </div>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="navigation">
+   <a href="#home" onclick="closeMenu()">الرئيسية</a>
+   <a href="#services" onclick="closeMenu()">الخدمات</a>
+   <a href="#requests" onclick="closeMenu()">تقديم طلب</a>
+   <a href="#tracking" onclick="closeMenu()">متابعة</a>
+   <a href="#about" onclick="closeMenu()">عن المكتب</a>
+   <a href="#contact" onclick="closeMenu()">التواصل</a>
+  </nav>
+ </div>
 </header>
 
 <main>
-
 <section class="hero" id="home">
-<div class="container">
-
-<div class="banner">
-<img src="93678b8e-b2f3-4abc-ac9a-58b1ce9f8ce8.JPG"
-alt="النائب عماد قاسم عزيز">
-</div>
-
-<div class="hero-text">
-<h1>مكتب النائب عماد قاسم عزيز</h1>
-<p>منصة إلكترونية لاستقبال طلبات وشكاوى ومقترحات المواطنين في محافظة ذي قار.</p>
-<a class="btn" href="#forms">تقديم طلب</a>
-<a class="btn" href="#complaints">تقديم شكوى</a>
-<a class="btn" href="#track">متابعة طلب</a>
-</div>
-
-</div>
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">الموقع الرسمي للمكتب النيابي</div>
+   <h1>صوت المواطن<br><span>أمانة ومسؤولية</span></h1>
+   <p>منصة إلكترونية لاستقبال طلبات المواطنين وشكاواهم ومتابعتها، بما يسهم في تعزيز التواصل وخدمة أبناء محافظة ذي قار.</p>
+   <div class="actions">
+    <a class="btn btn-gold" href="#requests">قدّم طلبك الآن ←</a>
+    <a class="btn btn-outline" href="#tracking">تابع معاملتك</a>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section id="services">
-<div class="container">
-<div class="heading">
-<h2>خدمات المنصة</h2>
-<p>اختر الخدمة المطلوبة من خلال المربعات التالية.</p>
-</div>
-
-<div class="cards">
-
-<div class="card service-card" onclick="location.href='#home'">
-<h3>🏠 الرئيسية</h3>
-<p>العودة إلى الواجهة الرئيسية للمنصة.</p>
-<a class="btn" href="#home">الدخول</a>
-</div>
-
-<div class="card service-card" onclick="location.href='#about'">
-<h3>🏛️ عن المكتب</h3>
-<p>معلومات عن مكتب النائب وخدماته.</p>
-<a class="btn" href="#about">الدخول</a>
-</div>
-
-<div class="card service-card" onclick="location.href='#forms'">
-<h3>📄 تقديم طلب</h3>
-<p>إرسال طلب رسمي إلى مكتب النائب.</p>
-<a class="btn" href="#forms">تقديم الآن</a>
-</div>
-
-<div class="card service-card" onclick="location.href='#complaints'">
-<h3>📝 تقديم شكوى</h3>
-<p>إرسال شكوى أو ملاحظة إلى المكتب.</p>
-<a class="btn" href="#complaints">تقديم الآن</a>
-</div>
-
-<div class="card service-card" onclick="location.href='#track'">
-<h3>🔎 متابعة الطلبات</h3>
-<p>متابعة حالة الطلب باستخدام الرقم المرجعي.</p>
-<a class="btn" href="#track">متابعة</a>
-</div>
-
-<div class="card service-card" onclick="location.href='#contact'">
-<h3>📞 التواصل</h3>
-<p>التواصل مع مكتب النائب.</p>
-<a class="btn" href="#contact">الدخول</a>
-</div>
-
-</div>
-</div>
+ <div class="container">
+  <div class="section-head">
+   <small>خدمات المكتب</small>
+   <h2>كيف نستطيع مساعدتك؟</h2>
+   <p>اختر الخدمة المناسبة وابدأ بتقديم طلبك إلكترونياً.</p>
+  </div>
+  <div class="services">
+   <a class="service" href="#requests">
+    <div class="service-icon">📄</div>
+    <h3>تقديم طلب</h3>
+    <p>إرسال طلبك إلى المكتب لمراجعته ومتابعته.</p>
+    <div class="arrow">←</div>
+   </a>
+   <a class="service" href="#requests">
+    <div class="service-icon">⚖️</div>
+    <h3>تقديم شكوى</h3>
+    <p>إيصال الشكاوى والملاحظات المتعلقة بالخدمات العامة.</p>
+    <div class="arrow">←</div>
+   </a>
+   <a class="service" href="#tracking">
+    <div class="service-icon">🔎</div>
+    <h3>متابعة معاملة</h3>
+    <p>معرفة آخر حالة لطلبك باستخدام الرقم المرجعي.</p>
+    <div class="arrow">←</div>
+   </a>
+   <a class="service" href="#requests">
+    <div class="service-icon">💡</div>
+    <h3>مقترحات المواطنين</h3>
+    <p>شاركنا أفكارك ومقترحاتك لتطوير الخدمات.</p>
+    <div class="arrow">←</div>
+   </a>
+   <a class="service" href="#about">
+    <div class="service-icon">🏛️</div>
+    <h3>عن المكتب</h3>
+    <p>تعرف على المكتب وأهداف المنصة وآلية التواصل.</p>
+    <div class="arrow">←</div>
+   </a>
+   <a class="service" href="#contact">
+    <div class="service-icon">☎️</div>
+    <h3>التواصل</h3>
+    <p>قنوات التواصل والاستفسار مع المكتب.</p>
+    <div class="arrow">←</div>
+   </a>
+  </div>
+ </div>
 </section>
 
-<section class="about" id="about">
-<div class="container">
-<div class="heading">
-<h2>عن المكتب</h2>
-<p>مكتب النائب عماد قاسم عزيز – محافظة ذي قار.</p>
-</div>
-<p>منصة تهدف إلى تسهيل التواصل الإلكتروني مع المواطنين وتنظيم استقبال الطلبات والشكاوى والمقترحات.</p>
-</div>
+<section class="form-section" id="requests">
+ <div class="container">
+  <div class="section-head">
+   <small>بوابة المواطنين</small>
+   <h2>نحن نستمع إليك</h2>
+   <p>املأ المعلومات المطلوبة وسيظهر لك رقم مرجعي لمتابعة الإرسال.</p>
+  </div>
+  <div class="form-grid">
+   <form class="panel" onsubmit="submitMessage(event,'طلب')">
+    <h3>تقديم طلب جديد</h3>
+    <p>أرسل طلبك إلى مكتب النائب.</p>
+    <div class="field">
+     <label>الاسم الكامل</label>
+     <input name="name" required placeholder="اكتب اسمك الثلاثي">
+    </div>
+    <div class="field">
+     <label>رقم الهاتف</label>
+     <input name="phone" required type="tel" placeholder="07xxxxxxxxx">
+    </div>
+    <div class="field">
+     <label>القضاء أو الناحية</label>
+     <input name="area" required placeholder="مثلاً: الناصرية">
+    </div>
+    <div class="field">
+     <label>موضوع الطلب</label>
+     <select name="subject" required>
+      <option value="">اختر الموضوع</option>
+      <option>طلب خدمي</option>
+      <option>طلب إنساني</option>
+      <option>طلب مقابلة</option>
+      <option>طلب آخر</option>
+     </select>
+    </div>
+    <div class="field">
+     <label>تفاصيل الطلب</label>
+     <textarea name="details" required placeholder="اكتب تفاصيل طلبك..."></textarea>
+    </div>
+    <button class="btn submit">إرسال الطلب</button>
+    <div class="notice">يرجى التأكد من صحة المعلومات قبل الإرسال.</div>
+   </form>
+
+   <form class="panel" onsubmit="submitMessage(event,'شكوى')">
+    <h3>تقديم شكوى</h3>
+    <p>خصص هذه الاستمارة لإيصال شكواك.</p>
+    <div class="field">
+     <label>الاسم الكامل</label>
+     <input name="name" required placeholder="اكتب اسمك الثلاثي">
+    </div>
+    <div class="field">
+     <label>رقم الهاتف</label>
+     <input name="phone" required type="tel" placeholder="07xxxxxxxxx">
+    </div>
+    <div class="field">
+     <label>الموقع</label>
+     <input name="area" required placeholder="القضاء / الناحية">
+    </div>
+    <div class="field">
+     <label>نوع الشكوى</label>
+     <select name="subject" required>
+      <option value="">اختر نوع الشكوى</option>
+      <option>خدمات بلدية</option>
+      <option>خدمات صحية</option>
+      <option>خدمات كهرباء</option>
+      <option>خدمات ماء</option>
+      <option>أخرى</option>
+     </select>
+    </div>
+    <div class="field">
+     <label>تفاصيل الشكوى</label>
+     <textarea name="details" required placeholder="اشرح موضوع الشكوى..."></textarea>
+    </div>
+    <button class="btn submit">إرسال الشكوى</button>
+    <div class="notice">تُستخدم المعلومات لغرض متابعة الشكوى.</div>
+   </form>
+  </div>
+ </div>
 </section>
 
-<section id="forms">
-<div class="container">
-<div class="heading">
-<h2>تقديم طلب</h2>
-<p>يرجى ملء البيانات لإرسال الطلب.</p>
-</div>
-
-<form class="form-card" id="requestForm">
-<h3>📄 استمارة تقديم طلب</h3>
-<div class="field"><label>الاسم الكامل</label><input name="name" required></div>
-<div class="field"><label>رقم الهاتف</label><input name="phone" required type="tel"></div>
-<div class="field"><label>القضاء / الناحية</label><input name="area"></div>
-<div class="field"><label>عنوان الطلب</label><input name="subject" required></div>
-<div class="field"><label>تفاصيل الطلب</label><textarea name="details" required></textarea></div>
-<button class="btn" type="submit">إرسال الطلب</button>
-</form>
-</div>
+<section id="tracking">
+ <div class="container">
+  <div class="section-head">
+   <small>خدمة المتابعة</small>
+   <h2>تابع طلبك بسهولة</h2>
+   <p>أدخل الرقم المرجعي الذي حصلت عليه عند تقديم الطلب.</p>
+  </div>
+  <div class="track-wrap">
+   <div class="field">
+    <input id="trackCode" placeholder="مثال: IMD-123456">
+    <button class="btn btn-gold" onclick="trackMessage()">بحث</button>
+   </div>
+   <div class="track-result" id="trackResult"></div>
+  </div>
+ </div>
 </section>
 
-<section id="complaints">
-<div class="container">
-<div class="heading">
-<h2>تقديم شكوى</h2>
-<p>استقبال الشكاوى والملاحظات.</p>
-</div>
-
-<form class="form-card" id="complaintForm">
-<h3>📝 استمارة تقديم شكوى</h3>
-<div class="field"><label>الاسم الكامل</label><input name="name" required></div>
-<div class="field"><label>رقم الهاتف</label><input name="phone" required type="tel"></div>
-<div class="field"><label>القضاء / الناحية</label><input name="area"></div>
-<div class="field"><label>عنوان الشكوى</label><input name="subject" required></div>
-<div class="field"><label>تفاصيل الشكوى</label><textarea name="details" required></textarea></div>
-<button class="btn" type="submit">إرسال الشكوى</button>
-</form>
-</div>
-</section>
-
-<section id="track">
-<div class="container">
-<div class="heading">
-<h2>متابعة الطلب</h2>
-<p>أدخل الرقم المرجعي الخاص بك.</p>
-</div>
-<div class="track-box">
-<div class="track-row">
-<input id="trackInput" placeholder="رقم المتابعة">
-<button class="btn" type="button" onclick="trackItem()">بحث</button>
-</div>
-<div class="result" id="result"></div>
-</div>
-</div>
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-art">✦</div>
+  <div class="about-text">
+   <small style="color:var(--gold);font-weight:900">عن المكتب</small>
+   <h2>التواصل أساس الخدمة</h2>
+   <p>تأتي هذه المنصة لتكون نافذة إلكترونية تسهّل على المواطنين إيصال طلباتهم وشكاواهم ومقترحاتهم إلى مكتب النائب عماد قاسم عزيز في محافظة ذي قار، وتوفر وسيلة منظمة لتسجيل الطلبات ومتابعتها.</p>
+  </div>
+ </div>
 </section>
 
 <section class="contact" id="contact">
-<div class="container">
-<h2>التواصل مع المكتب</h2>
-<p>محافظة ذي قار – العراق</p>
-<p>رقم الهاتف وواتساب المكتب سيضافان لاحقاً.</p>
-</div>
+ <div class="container">
+  <div class="section-head">
+   <small>ابقَ على تواصل</small>
+   <h2>مكتب النائب عماد قاسم عزيز</h2>
+   <p>محافظة ذي قار – العراق</p>
+  </div>
+  <div class="contact-grid">
+   <div class="contact-item"><strong>📍 الموقع</strong><span>محافظة ذي قار</span></div>
+   <div class="contact-item"><strong>☎️ الهاتف</strong><span>سيتم إضافة رقم المكتب</span></div>
+   <div class="contact-item"><strong>✉️ التواصل</strong><span>استقبال طلبات المواطنين إلكترونياً</span></div>
+  </div>
+ </div>
 </section>
-
 </main>
 
 <footer>
-جميع الحقوق محفوظة © 2026 مكتب النائب عماد قاسم عزيز
+ © 2026 مكتب النائب عماد قاسم عزيز — جميع الحقوق محفوظة.
+ <br><span>تصميم وتطوير المنصة</span>
 </footer>
 
-<button class="admin-button" onclick="openAdmin()">⚙ MUJAB</button>
+<button class="admin-entry" onclick="openAdmin()" title="لوحة الإدارة">⚙</button>
 
 <div class="modal" id="adminModal">
-<div class="modal-content">
-
-<h2>MUJAB | لوحة تحكم المدير</h2>
-
-<div id="login">
-<div class="field">
-<label>اسم المستخدم</label>
-<input id="user" autocomplete="username" value="mujab">
-</div>
-<div class="field">
-<label>كلمة المرور</label>
-<input id="pass" type="password" autocomplete="current-password">
-</div>
-<button class="btn" onclick="login()">تسجيل الدخول</button>
-</div>
-
-<div id="dashboard" style="display:none">
-
-<div class="stats">
-<div class="stat">كل الرسائل<b id="total">0</b></div>
-<div class="stat">الطلبات<b id="requests">0</b></div>
-<div class="stat">الشكاوى<b id="complaintsCount">0</b></div>
-</div>
-
-<div class="table-wrap" id="table"></div>
-
-<button class="btn" onclick="logout()">خروج</button>
-<button class="btn" onclick="exportCSV()">تنزيل البيانات</button>
-</div>
-
-<button class="btn" style="margin-top:15px" onclick="closeAdmin()">إغلاق</button>
-
-</div>
+ <div class="modal-box">
+  <div class="modal-head">
+   <h2>لوحة إدارة MUJAB</h2>
+   <button class="close" onclick="closeAdmin()">✕</button>
+  </div>
+  <div id="loginArea" class="login-box">
+   <h3 style="text-align:center;margin-bottom:20px;color:var(--navy)">تسجيل دخول الإدارة</h3>
+   <form onsubmit="login(event)">
+    <div class="field"><label>اسم المستخدم</label><input id="adminUser" required></div>
+    <div class="field"><label>كلمة المرور</label><input id="adminPass" type="password" required></div>
+    <button class="btn submit">دخول</button>
+   </form>
+   <p id="loginError" style="color:#b22;text-align:center;margin-top:12px"></p>
+  </div>
+  <div id="dashboard" style="display:none">
+   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <h3>مرحباً MUJAB</h3>
+    <button class="small-btn delete-btn" onclick="logout()">تسجيل الخروج</button>
+   </div>
+   <div class="admin-stats">
+    <div class="stat"><strong id="totalCount">0</strong><span>كل الرسائل</span></div>
+    <div class="stat"><strong id="newCount">0</strong><span>قيد المراجعة</span></div>
+    <div class="stat"><strong id="doneCount">0</strong><span>مكتملة</span></div>
+   </div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px">
+    <button class="small-btn save-btn" onclick="renderMessages()">تحديث القائمة</button>
+    <button class="small-btn save-btn" onclick="exportCSV()">تصدير Excel CSV</button>
+   </div>
+   <div id="messagesList"></div>
+  </div>
+ </div>
 </div>
 
 <script>
 const ADMIN_USER = "mujab";
 const ADMIN_PASS = "mujab2027@";
-const KEY = "office_messages";
+const STORAGE_KEY = "mujab_office_messages";
 
-const STATUSES = [
-"تم الاستلام",
-"قيد المراجعة",
-"قيد المتابعة",
-"تمت الإجابة",
-"مكتمل"
-];
-
-function getData(){
-try{
-return JSON.parse(localStorage.getItem(KEY)||"[]");
-}catch(e){
-return [];
+function getMessages(){
+ try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]")}
+ catch(e){return []}
 }
+function saveMessages(data){
+ localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
 }
-
-function saveData(data){
-localStorage.setItem(KEY,JSON.stringify(data));
+function toggleMenu(){
+ document.getElementById("navigation").classList.toggle("open");
 }
-
-function refNumber(){
-return "IQ-2026-"+Date.now().toString().slice(-7);
+function closeMenu(){
+ document.getElementById("navigation").classList.remove("open");
 }
-
-function escapeHTML(s){
-return String(s||"").replace(/[&<>"']/g,c=>({
-"&":"&amp;",
-"<":"&lt;",
-">":"&gt;",
-'"':"&quot;",
-"'":"&#39;"
-}[c]));
+function submitMessage(event,type){
+ event.preventDefault();
+ const form=event.target;
+ const data=Object.fromEntries(new FormData(form).entries());
+ const messages=getMessages();
+ const code="IMD-"+Math.floor(100000+Math.random()*900000);
+ messages.unshift({
+  id:Date.now(),code,type,
+  name:data.name,phone:data.phone,area:data.area,
+  subject:data.subject,details:data.details,
+  status:"قيد المراجعة",reply:"",
+  date:new Date().toLocaleString("ar-IQ")
+ });
+ saveMessages(messages);
+ form.reset();
+ alert("تم تسجيل المعلومات على هذا الجهاز.\nالرقم المرجعي: "+code+"\nاحتفظ بالرقم للمتابعة.");
 }
-
-function setupForm(id,type){
-document.getElementById(id).addEventListener("submit",function(e){
-
-e.preventDefault();
-
-const data=Object.fromEntries(new FormData(this).entries());
-
-const item={
-...data,
-type,
-ref:refNumber(),
-status:"تم الاستلام",
-date:new Date().toLocaleString("ar-IQ"),
-reply:""
-};
-
-const all=getData();
-all.unshift(item);
-saveData(all);
-
-this.reset();
-
-alert("تم تسجيل "+type+"\nرقم المتابعة: "+item.ref);
-
-document.getElementById("trackInput").value=item.ref;
-trackItem();
-
-});
+function trackMessage(){
+ const code=document.getElementById("trackCode").value.trim().toUpperCase();
+ const result=document.getElementById("trackResult");
+ const item=getMessages().find(m=>m.code.toUpperCase()===code);
+ result.style.display="block";
+ if(!item){
+  result.innerHTML="لم يتم العثور على طلب بهذا الرقم.";
+  return;
+ }
+ result.innerHTML=`
+ <strong>رقم الطلب:</strong> ${escapeHTML(item.code)}<br>
+ <strong>نوع المعاملة:</strong> ${escapeHTML(item.type)}<br>
+ <strong>تاريخ التسجيل:</strong> ${escapeHTML(item.date)}<br>
+ <strong>الحالة:</strong> ${escapeHTML(item.status)}<br>
+ <strong>رد الإدارة:</strong> ${escapeHTML(item.reply||"لا يوجد رد حالياً")}
+ `;
 }
-
-setupForm("requestForm","طلب");
-setupForm("complaintForm","شكوى");
-
-function trackItem(){
-
-const ref=document.getElementById("trackInput").value.trim();
-const item=getData().find(x=>x.ref===ref);
-const result=document.getElementById("result");
-
-result.style.display="block";
-
-if(!item){
-result.innerHTML="<b>لم يتم العثور على الطلب.</b>";
-return;
+function escapeHTML(value){
+ return String(value??"").replace(/[&<>"']/g,c=>({
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ }[c]));
 }
-
-result.innerHTML=`
-<b>${escapeHTML(item.type)}: ${escapeHTML(item.subject)}</b>
-<p>الرقم: ${escapeHTML(item.ref)}</p>
-<p>الحالة: <b>${escapeHTML(item.status)}</b></p>
-<p>التاريخ: ${escapeHTML(item.date)}</p>
-${item.reply?`<p>رد المكتب: ${escapeHTML(item.reply)}</p>`:""}
-`;
-}
-
 function openAdmin(){
-document.getElementById("adminModal").classList.add("show");
+ document.getElementById("adminModal").classList.add("show");
 }
-
 function closeAdmin(){
-document.getElementById("adminModal").classList.remove("show");
+ document.getElementById("adminModal").classList.remove("show");
 }
-
-function login(){
-
-if(
-document.getElementById("user").value===ADMIN_USER &&
-document.getElementById("pass").value===ADMIN_PASS
-){
-
-document.getElementById("login").style.display="none";
-document.getElementById("dashboard").style.display="block";
-render();
-
-}else{
-alert("بيانات الدخول غير صحيحة");
+function login(e){
+ e.preventDefault();
+ const u=document.getElementById("adminUser").value;
+ const p=document.getElementById("adminPass").value;
+ if(u===ADMIN_USER&&p===ADMIN_PASS){
+  document.getElementById("loginArea").style.display="none";
+  document.getElementById("dashboard").style.display="block";
+  renderMessages();
+ }else{
+  document.getElementById("loginError").textContent="بيانات الدخول غير صحيحة.";
+ }
 }
-}
-
 function logout(){
-document.getElementById("dashboard").style.display="none";
-document.getElementById("login").style.display="block";
-document.getElementById("pass").value="";
+ document.getElementById("dashboard").style.display="none";
+ document.getElementById("loginArea").style.display="block";
+ document.getElementById("adminUser").value="";
+ document.getElementById("adminPass").value="";
 }
-
-function render(){
-
-const data=getData();
-
-document.getElementById("total").textContent=data.length;
-document.getElementById("requests").textContent=
-data.filter(x=>x.type==="طلب").length;
-document.getElementById("complaintsCount").textContent=
-data.filter(x=>x.type==="شكوى").length;
-
-if(!data.length){
-document.getElementById("table").innerHTML="<p>لا توجد طلبات حالياً.</p>";
-return;
+function renderMessages(){
+ const messages=getMessages();
+ document.getElementById("totalCount").textContent=messages.length;
+ document.getElementById("newCount").textContent=messages.filter(m=>m.status==="قيد المراجعة").length;
+ document.getElementById("doneCount").textContent=messages.filter(m=>m.status==="مكتملة").length;
+ const list=document.getElementById("messagesList");
+ if(!messages.length){
+  list.innerHTML="<p style='text-align:center;padding:30px;color:#7b8498'>لا توجد طلبات مسجلة على هذا الجهاز.</p>";
+  return;
+ }
+ list.innerHTML=messages.map(m=>`
+ <div class="message-card">
+  <h4>${escapeHTML(m.type)} — ${escapeHTML(m.code)}</h4>
+  <p>
+   <b>الاسم:</b> ${escapeHTML(m.name)}<br>
+   <b>الهاتف:</b> ${escapeHTML(m.phone)}<br>
+   <b>الموقع:</b> ${escapeHTML(m.area)}<br>
+   <b>الموضوع:</b> ${escapeHTML(m.subject)}<br>
+   <b>التفاصيل:</b> ${escapeHTML(m.details)}<br>
+   <b>التاريخ:</b> ${escapeHTML(m.date)}
+  </p>
+  <label style="display:block;margin-top:10px;font-weight:700">حالة المعاملة</label>
+  <select id="status-${m.id}">
+   ${["قيد المراجعة","قيد الإجراء","مكتملة","مرفوضة"].map(s=>`<option ${m.status===s?"selected":""}>${s}</option>`).join("")}
+  </select>
+  <textarea id="reply-${m.id}" placeholder="اكتب رد الإدارة...">${escapeHTML(m.reply)}</textarea>
+  <div class="message-actions">
+   <button class="small-btn save-btn" onclick="updateMessage(${m.id})">حفظ التعديلات</button>
+   <button class="small-btn delete-btn" onclick="deleteMessage(${m.id})">حذف</button>
+  </div>
+ </div>`).join("");
 }
-
-document.getElementById("table").innerHTML=`
-<table>
-<tr>
-<th>الرقم والنوع</th>
-<th>المواطن</th>
-<th>التفاصيل</th>
-<th>الحالة</th>
-<th>الرد</th>
-</tr>
-
-${data.map(x=>`
-<tr>
-<td>${escapeHTML(x.type)}<br>${escapeHTML(x.ref)}</td>
-<td>${escapeHTML(x.name)}<br>${escapeHTML(x.phone)}</td>
-<td>${escapeHTML(x.subject)}<br>${escapeHTML(x.details)}</td>
-<td>
-<select onchange="updateStatus('${x.ref}',this.value)">
-${STATUSES.map(s=>`
-<option ${x.status===s?"selected":""}>${s}</option>
-`).join("")}
-</select>
-</td>
-<td>
-<textarea id="reply-${x.ref}" rows="2">${escapeHTML(x.reply)}</textarea>
-<button class="btn" onclick="saveReply('${x.ref}')">حفظ الرد</button>
-</td>
-</tr>
-`).join("")}
-</table>
-`;
+function updateMessage(id){
+ const messages=getMessages();
+ const item=messages.find(m=>m.id===id);
+ if(!item)return;
+ item.status=document.getElementById("status-"+id).value;
+ item.reply=document.getElementById("reply-"+id).value;
+ saveMessages(messages);
+ renderMessages();
+ alert("تم حفظ التعديلات.");
 }
-
-function updateStatus(ref,status){
-
-const data=getData();
-const item=data.find(x=>x.ref===ref);
-
-if(item){
-item.status=status;
-saveData(data);
-render();
+function deleteMessage(id){
+ if(!confirm("متأكد من حذف هذه الرسالة؟"))return;
+ saveMessages(getMessages().filter(m=>m.id!==id));
+ renderMessages();
 }
-}
-
-function saveReply(ref){
-
-const data=getData();
-const item=data.find(x=>x.ref===ref);
-
-if(item){
-item.reply=document.getElementById("reply-"+ref).value;
-saveData(data);
-alert("تم حفظ الرد");
-}
-}
-
 function exportCSV(){
-
-const data=getData();
-
-if(!data.length){
-alert("لا توجد بيانات");
-return;
-}
-
-const headers=[
-"النوع","الرقم","الاسم","الهاتف",
-"الموضوع","التفاصيل","الحالة"
-];
-
-const rows=data.map(x=>[
-x.type,x.ref,x.name,x.phone,
-x.subject,x.details,x.status
-]);
-
-const csv="\uFEFF"+
-[headers,...rows].map(r=>
-r.map(v=>'"'+String(v||"").replace(/"/g,'""')+'"').join(",")
-).join("\n");
-
-const a=document.createElement("a");
-a.href=URL.createObjectURL(
-new Blob([csv],{type:"text/csv;charset=utf-8"})
-);
-a.download="MUJAB-requests.csv";
-a.click();
-URL.revokeObjectURL(a.href);
+ const messages=getMessages();
+ if(!messages.length){alert("لا توجد بيانات للتصدير.");return;}
+ const rows=[["الرقم","النوع","الاسم","الهاتف","الموقع","الموضوع","التفاصيل","الحالة","الرد","التاريخ"]];
+ messages.forEach(m=>rows.push([m.code,m.type,m.name,m.phone,m.area,m.subject,m.details,m.status,m.reply,m.date]));
+ const csv="\uFEFF"+rows.map(r=>r.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\n");
+ const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement("a");
+ a.href=url;a.download="mujab-messages.csv";a.click();
+ URL.revokeObjectURL(url);
 }
 </script>
-
 </body>
 </html>
